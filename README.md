@@ -5,13 +5,6 @@
 ## 📌 About Me
 - 💡 BTech in CSE & AI ⚡ Breaking & securing systems in Cybersecurity, shipping smart AI, and exploring on-chain Web3 chaos. Always down to team up on open-source builds, field projects & hackathons — plus I bring solid communication and team soft skills.
 
-<p align="center">
-  <strong>7 contributions in the last year</strong>
-</p>
-<p align="center">
-  <img width="100%" height="280em" src="https://ghchart.rshah.org/39d353/LAMBO163" alt="7 contributions in the last year" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 <p align="center">
